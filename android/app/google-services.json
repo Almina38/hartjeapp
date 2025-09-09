@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "817305978930",
+    "project_id": "medewerkersapp-thartje",
+    "storage_bucket": "medewerkersapp-thartje.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:817305978930:android:8c6cf50e061eb65cbb542b",
+        "android_client_info": {
+          "package_name": "com.example.hartjeapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-O4Z0Y9rGHDdwJ3dR0PaE7N3MgUwxN78"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
